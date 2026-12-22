@@ -15,7 +15,7 @@ dvc = {extras =["gdrive","gs"], version = "2.56.0"}
 [tool.poetry.group.dev.dependencies]
 jupyterlab = "~=3.6.3"
 pytest = "~=7.3"
-black = "~=23.3"
+black = ">=23.3,<27.0"
 isort = "~=5.12"
 flake8 = "~=6.0"
 mypy = "~=1.2"
